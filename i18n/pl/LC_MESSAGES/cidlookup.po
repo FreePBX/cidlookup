@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: PACKAGE VERSION\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2024-03-07 13:38+0000\n"
+"POT-Creation-Date: 2026-12-04 09:29+0000\n"
 "PO-Revision-Date: 2023-11-18 16:01+0000\n"
 "Last-Translator: Szymon Wysokinski <szymon.wysokinski@sqspolska.pl>\n"
 "Language-Team: Polish <http://weblate.freepbx.org/projects/freepbx/cidlookup/"
@@ -77,6 +77,16 @@ msgstr "Działania"
 msgid "Add CIDLookup Source"
 msgstr ""
 
+#: cidlookup.i18n.php:6
+msgid "Admin"
+msgstr "Administrator"
+
+#: cidlookup.i18n.php:8
+msgid ""
+"Allows CallerID Lookup of incoming calls against different sources "
+"(OpenCNAM, MySQL, HTTP, ENUM, Phonebook Module)"
+msgstr ""
+
 #: views/form.php:242
 msgid "Auth Token"
 msgstr ""
@@ -95,6 +105,14 @@ msgstr ""
 
 #: views/form.php:183
 msgid "Caller ID Format"
+msgstr ""
+
+#: cidlookup.i18n.php:4
+msgid "CallerID Lookup"
+msgstr ""
+
+#: cidlookup.i18n.php:10
+msgid "CallerID Lookup Sources"
 msgstr ""
 
 #: views/form.php:562
@@ -388,6 +406,3 @@ msgid ""
 "Your OpenCNAM Auth Token. This can be found on your OpenCNAM dashboard page: "
 "https://www.opencnam.com/dashboard"
 msgstr ""
-
-#~ msgid "Admin"
-#~ msgstr "Administrator"
